@@ -1,0 +1,3 @@
+ibg
+bbgpbgnbg
+bngrnbigp
